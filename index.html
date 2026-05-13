@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="GestãoFin">
+<meta name="theme-color" content="#0A0F1E">
+<title>GestãoFin</title>
+<style>
+  body { margin:0; background:#0A0F1E; display:flex; align-items:center; justify-content:center; height:100vh; }
+  .logo { font-family:Arial,sans-serif; font-size:28px; font-weight:900; color:#fff; }
+  .logo span { color:#3B82F6; }
+  .sub { color:#64748B; font-size:13px; text-align:center; margin-top:8px; font-family:Arial,sans-serif; }
+</style>
+</head>
+<body>
+<div style="text-align:center">
+  <div class="logo">Gestão<span>Fin</span></div>
+  <div class="sub">Carregando...</div>
+</div>
+<script>
+  // Detect mobile or desktop
+  var isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent) || window.innerWidth < 768;
+  // Redirect to correct version
+  if (isMobile) {
+    window.location.replace('./app-mobile.html');
+  } else {
+    window.location.replace('./app-desktop.html');
+  }
+</script>
+</body>
+</html>
